@@ -1,4 +1,4 @@
-# Rock Paper Scissors
+# ThrowDown: Rock Paper Scissors
 
 A browser game of Rock Paper Scissors against the computer, with a live scoreboard and visual feedback on every round.
 
